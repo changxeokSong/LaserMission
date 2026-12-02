@@ -1,0 +1,20 @@
+{
+  "selection": "stage9-and-10-confirmed",
+  "models": [
+    {
+      "seed_index": 0,
+      "path": "runs\\laser_iterative_generalization_20261202\\round10\\candidate0.pt",
+      "sha256": "4574eb5943a3fb0c139296729a46429e348f3ad2ecc9d84535d3f347749a7a85"
+    },
+    {
+      "seed_index": 1,
+      "path": "runs\\laser_iterative_generalization_20261202\\round10\\candidate1.pt",
+      "sha256": "b1803ba97922b4b545fa5815aceae0a3be3a4b143889f377c094a6841fdb0178"
+    },
+    {
+      "seed_index": 2,
+      "path": "runs\\laser_iterative_generalization_20261202\\round10\\candidate2.pt",
+      "sha256": "648cb5c057bd27ec78aeda16eb5ffc26a7f988a8d3a5875e86e44ba68b3397ce"
+    }
+  ]
+}

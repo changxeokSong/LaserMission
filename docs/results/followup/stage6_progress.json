@@ -1,0 +1,75 @@
+{
+  "trial": {
+    "base": {
+      "one": [
+        300,
+        271,
+        174,
+        66,
+        17,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "three": [
+        300,
+        300,
+        285,
+        192,
+        100,
+        22,
+        16,
+        15,
+        15,
+        14
+      ],
+      "l6": 23,
+      "by_seed": [
+        6,
+        1,
+        7
+      ]
+    },
+    "candidate": {
+      "one": [
+        300,
+        271,
+        174,
+        66,
+        17,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "three": [
+        300,
+        300,
+        285,
+        192,
+        100,
+        28,
+        16,
+        14,
+        14,
+        12
+      ],
+      "l6": 24,
+      "by_seed": [
+        5,
+        3,
+        4
+      ]
+    }
+  },
+  "qualified": false,
+  "confirmed": false,
+  "recommended_models": [
+    "runs\\laser_iterative_generalization_20261202\\round10\\candidate0.pt",
+    "runs\\laser_iterative_generalization_20261202\\round10\\candidate1.pt",
+    "runs\\laser_iterative_generalization_20261202\\round10\\candidate2.pt"
+  ]
+}

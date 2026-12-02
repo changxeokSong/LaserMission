@@ -1,0 +1,36 @@
+{
+  "seed": 271000,
+  "max_attempts": 1,
+  "layout": "fixed campaign templates",
+  "player": "v3.0",
+  "model": "v4.0 dagger_seed0/model.pt",
+  "summary": {
+    "reached": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "cleared": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "completed": 200,
+    "campaigns": 200,
+    "completion_rate": 1.0
+  }
+}

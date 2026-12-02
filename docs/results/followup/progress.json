@@ -1,0 +1,211 @@
+{
+  "round9": {
+    "promoted": true,
+    "result": {
+      "base": {
+        "one": [
+          300,
+          268,
+          163,
+          43,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "three": [
+          300,
+          300,
+          278,
+          187,
+          114,
+          22,
+          18,
+          14,
+          8,
+          3
+        ],
+        "solo": 96
+      },
+      "candidate": {
+        "one": [
+          300,
+          268,
+          163,
+          43,
+          12,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "three": [
+          300,
+          300,
+          278,
+          187,
+          114,
+          22,
+          18,
+          14,
+          14,
+          4
+        ],
+        "solo": 272
+      }
+    },
+    "models_after": [
+      "runs\\laser_iterative_generalization_20261202\\round9\\candidate0.pt",
+      "runs\\laser_iterative_generalization_20261202\\round9\\candidate1.pt",
+      "runs\\laser_iterative_generalization_20261202\\round9\\candidate2.pt"
+    ]
+  },
+  "round10": {
+    "promoted": true,
+    "result": {
+      "base": {
+        "one": [
+          300,
+          268,
+          162,
+          53,
+          13,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "three": [
+          300,
+          300,
+          277,
+          199,
+          111,
+          24,
+          21,
+          21,
+          21,
+          3
+        ],
+        "solo": 27
+      },
+      "candidate": {
+        "one": [
+          300,
+          268,
+          162,
+          53,
+          13,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "three": [
+          300,
+          300,
+          277,
+          199,
+          111,
+          24,
+          21,
+          21,
+          21,
+          20
+        ],
+        "solo": 176
+      }
+    },
+    "models_after": [
+      "runs\\laser_iterative_generalization_20261202\\round10\\candidate0.pt",
+      "runs\\laser_iterative_generalization_20261202\\round10\\candidate1.pt",
+      "runs\\laser_iterative_generalization_20261202\\round10\\candidate2.pt"
+    ]
+  },
+  "confirm": {
+    "base": {
+      "one": [
+        300,
+        268,
+        156,
+        48,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "three": [
+        300,
+        299,
+        270,
+        181,
+        104,
+        16,
+        10,
+        9,
+        4,
+        1
+      ],
+      "l9": 104,
+      "l10": 27,
+      "three_by_seed": [
+        0,
+        0,
+        1
+      ]
+    },
+    "candidate": {
+      "one": [
+        300,
+        268,
+        156,
+        48,
+        13,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "three": [
+        300,
+        299,
+        270,
+        181,
+        104,
+        16,
+        10,
+        9,
+        9,
+        8
+      ],
+      "l9": 260,
+      "l10": 192,
+      "three_by_seed": [
+        4,
+        2,
+        2
+      ]
+    }
+  },
+  "final": {
+    "confirmation_improved": true,
+    "candidate_models": [
+      "runs\\laser_iterative_generalization_20261202\\round10\\candidate0.pt",
+      "runs\\laser_iterative_generalization_20261202\\round10\\candidate1.pt",
+      "runs\\laser_iterative_generalization_20261202\\round10\\candidate2.pt"
+    ],
+    "recommended_models": [
+      "runs\\laser_iterative_generalization_20261202\\round10\\candidate0.pt",
+      "runs\\laser_iterative_generalization_20261202\\round10\\candidate1.pt",
+      "runs\\laser_iterative_generalization_20261202\\round10\\candidate2.pt"
+    ]
+  }
+}

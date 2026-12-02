@@ -1,0 +1,116 @@
+{
+  "selected": "normal",
+  "results": {
+    "prior": {
+      "checkpoint": "runs\\laser_procedural_continuation_20261201\\teacher_l6\\ckpt_000917504.pt",
+      "score": {
+        "reached": [
+          200
+        ],
+        "cleared": [
+          19
+        ],
+        "completed": 19,
+        "campaigns": 200,
+        "completion_rate": 0.095,
+        "start_hashes_by_batch": {
+          "921600": "d2ecc3ade5ef0869e54ac9defd62221d68a1bfe9b8903c265615c62df660f02a",
+          "921601": "55450f8c6c931a2e62831f86e198291849494cc34bb5211a7ca8f3dac7d92f39",
+          "921602": "25e568682c3220aca3429a933ba5f7100be9ca12e89e22faf8c9e49b9a63f442",
+          "921603": "b27abc6b0c614b32b6b82a50f7dd9f844ea3f203bb677e58e6786bb8bd8e9a85",
+          "921604": "1dc06f871a3749e504d3f5a8d2912697e0561695a3e458801b468555587472df",
+          "921605": "3c102728a52e3c8946f5122f90620dc211d8bb6dd1eda4ccfee6d94bdb05ddb9",
+          "921606": "5f17e8e9c73704dda361eb29908adf2c221070e31df619c4a7dd0fbecd301217",
+          "921607": "6dd41828f93edd3346f3633fbe806a0af0504e9ce41fa2158865608c3fa77acf",
+          "921608": "c08e0a3db416229303db4cf1b950db80144239496821f4533e3f4d346fdf9880",
+          "921609": "131c9e779e67ee9201d99508c3b32c95e7a35217c427387b48a4d15b27b0e85e",
+          "921610": "4c94bfd6776c1aab8ec33a635ab2d8e704cfafafc26b505f6bfc536e724f6795",
+          "921611": "a71ffd7da3ea7a7421d247a39a3189d251a2b7ead22d30dcfa59a211858c9f6b",
+          "921612": "35d896ea59a00e8f31c063df82b87a7bb60468244eda4add3998033578be6d43",
+          "921613": "ef72e1f10f249206ee36a37782b103709297f32ee56a8c5854789dee3d8c2048",
+          "921614": "79add0a8870cb042be90f29e9fc9cb92a0ec782fd384cd0e90c8d7ab2361c3f1",
+          "921615": "84d5b5e65bbe13b1a7908b83c53370e96b9e8a52366f962933725326d566310f",
+          "921616": "d0f736c79384d736ec550f1db87334dacd0ca92199ff304b28709dfeb1d7d4bc",
+          "921617": "0724bb0ae383f0f5ec309889c5245c48a6e21c901ce1ef41ed76f2413ab6971d",
+          "921618": "0f32f4f0c0319fd69b85087200f7444ef5ef0ed9fa75fe6fd56b17e8250fd608",
+          "921619": "5032527b4c405a48f937f464cd3818586e71277a2520d8eec99ced39e2fbfaff"
+        },
+        "retry_start_hashes": {}
+      }
+    },
+    "normal": {
+      "checkpoint": "runs\\laser_iterative_generalization_20261202\\stage6_normal\\model.pt",
+      "score": {
+        "reached": [
+          200
+        ],
+        "cleared": [
+          23
+        ],
+        "completed": 23,
+        "campaigns": 200,
+        "completion_rate": 0.115,
+        "start_hashes_by_batch": {
+          "921600": "d2ecc3ade5ef0869e54ac9defd62221d68a1bfe9b8903c265615c62df660f02a",
+          "921601": "55450f8c6c931a2e62831f86e198291849494cc34bb5211a7ca8f3dac7d92f39",
+          "921602": "25e568682c3220aca3429a933ba5f7100be9ca12e89e22faf8c9e49b9a63f442",
+          "921603": "b27abc6b0c614b32b6b82a50f7dd9f844ea3f203bb677e58e6786bb8bd8e9a85",
+          "921604": "1dc06f871a3749e504d3f5a8d2912697e0561695a3e458801b468555587472df",
+          "921605": "3c102728a52e3c8946f5122f90620dc211d8bb6dd1eda4ccfee6d94bdb05ddb9",
+          "921606": "5f17e8e9c73704dda361eb29908adf2c221070e31df619c4a7dd0fbecd301217",
+          "921607": "6dd41828f93edd3346f3633fbe806a0af0504e9ce41fa2158865608c3fa77acf",
+          "921608": "c08e0a3db416229303db4cf1b950db80144239496821f4533e3f4d346fdf9880",
+          "921609": "131c9e779e67ee9201d99508c3b32c95e7a35217c427387b48a4d15b27b0e85e",
+          "921610": "4c94bfd6776c1aab8ec33a635ab2d8e704cfafafc26b505f6bfc536e724f6795",
+          "921611": "a71ffd7da3ea7a7421d247a39a3189d251a2b7ead22d30dcfa59a211858c9f6b",
+          "921612": "35d896ea59a00e8f31c063df82b87a7bb60468244eda4add3998033578be6d43",
+          "921613": "ef72e1f10f249206ee36a37782b103709297f32ee56a8c5854789dee3d8c2048",
+          "921614": "79add0a8870cb042be90f29e9fc9cb92a0ec782fd384cd0e90c8d7ab2361c3f1",
+          "921615": "84d5b5e65bbe13b1a7908b83c53370e96b9e8a52366f962933725326d566310f",
+          "921616": "d0f736c79384d736ec550f1db87334dacd0ca92199ff304b28709dfeb1d7d4bc",
+          "921617": "0724bb0ae383f0f5ec309889c5245c48a6e21c901ce1ef41ed76f2413ab6971d",
+          "921618": "0f32f4f0c0319fd69b85087200f7444ef5ef0ed9fa75fe6fd56b17e8250fd608",
+          "921619": "5032527b4c405a48f937f464cd3818586e71277a2520d8eec99ced39e2fbfaff"
+        },
+        "retry_start_hashes": {}
+      }
+    },
+    "gap_decay": {
+      "checkpoint": "runs\\laser_iterative_generalization_20261202\\stage6_gap_decay\\ckpt_000393216.pt",
+      "score": {
+        "reached": [
+          200
+        ],
+        "cleared": [
+          18
+        ],
+        "completed": 18,
+        "campaigns": 200,
+        "completion_rate": 0.09,
+        "start_hashes_by_batch": {
+          "921600": "d2ecc3ade5ef0869e54ac9defd62221d68a1bfe9b8903c265615c62df660f02a",
+          "921601": "55450f8c6c931a2e62831f86e198291849494cc34bb5211a7ca8f3dac7d92f39",
+          "921602": "25e568682c3220aca3429a933ba5f7100be9ca12e89e22faf8c9e49b9a63f442",
+          "921603": "b27abc6b0c614b32b6b82a50f7dd9f844ea3f203bb677e58e6786bb8bd8e9a85",
+          "921604": "1dc06f871a3749e504d3f5a8d2912697e0561695a3e458801b468555587472df",
+          "921605": "3c102728a52e3c8946f5122f90620dc211d8bb6dd1eda4ccfee6d94bdb05ddb9",
+          "921606": "5f17e8e9c73704dda361eb29908adf2c221070e31df619c4a7dd0fbecd301217",
+          "921607": "6dd41828f93edd3346f3633fbe806a0af0504e9ce41fa2158865608c3fa77acf",
+          "921608": "c08e0a3db416229303db4cf1b950db80144239496821f4533e3f4d346fdf9880",
+          "921609": "131c9e779e67ee9201d99508c3b32c95e7a35217c427387b48a4d15b27b0e85e",
+          "921610": "4c94bfd6776c1aab8ec33a635ab2d8e704cfafafc26b505f6bfc536e724f6795",
+          "921611": "a71ffd7da3ea7a7421d247a39a3189d251a2b7ead22d30dcfa59a211858c9f6b",
+          "921612": "35d896ea59a00e8f31c063df82b87a7bb60468244eda4add3998033578be6d43",
+          "921613": "ef72e1f10f249206ee36a37782b103709297f32ee56a8c5854789dee3d8c2048",
+          "921614": "79add0a8870cb042be90f29e9fc9cb92a0ec782fd384cd0e90c8d7ab2361c3f1",
+          "921615": "84d5b5e65bbe13b1a7908b83c53370e96b9e8a52366f962933725326d566310f",
+          "921616": "d0f736c79384d736ec550f1db87334dacd0ca92199ff304b28709dfeb1d7d4bc",
+          "921617": "0724bb0ae383f0f5ec309889c5245c48a6e21c901ce1ef41ed76f2413ab6971d",
+          "921618": "0f32f4f0c0319fd69b85087200f7444ef5ef0ed9fa75fe6fd56b17e8250fd608",
+          "921619": "5032527b4c405a48f937f464cd3818586e71277a2520d8eec99ced39e2fbfaff"
+        },
+        "retry_start_hashes": {}
+      }
+    }
+  }
+}
